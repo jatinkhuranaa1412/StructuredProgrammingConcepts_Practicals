@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#define COLLEGE "ABC College"
+#define COLLEGE "Chitkara University"
 
 int main()
 {
@@ -10,7 +10,7 @@ int main()
     char grade = 'A';
 
     // Declaring a constant
-    const int rollNo = 101;
+    const int rollNo = 2610990500;
 
     // Displaying variable values
     printf("College Name: %s\n", COLLEGE);
