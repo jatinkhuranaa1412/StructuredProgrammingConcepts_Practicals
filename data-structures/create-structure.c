@@ -8,9 +8,9 @@ struct studentInfo
 };
 int main() {
     struct studentInfo student1;
-    student1.marks = 85.5;
-    student1.rollNumber = 500;
-    strcpy(student1.name, "Jatin");
+    scanf("%f", &student1.marks);
+    scanf("%d", &student1.rollNumber);
+    scanf("%s", student1.name);
     printf("Student Name: %s\n", student1.name);
     printf("Roll Number: %d\n", student1.rollNumber);
     printf("Marks: %.2f\n", student1.marks);
