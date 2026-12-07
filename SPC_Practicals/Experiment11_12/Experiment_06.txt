@@ -1,0 +1,27 @@
+Experiment No. 6.
+
+Aim: Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+
+1) Data types: int, float, double and char.
+
+2) Type modifiers: short, long, signed and unsigned change size and range.
+
+3) sizeof operator: returns the memory size in bytes of a type or variable.
+
+4) Arithmetic operators: +, -, *, / and % on different types.
+
+Application: The program prints the memory size of each data type on the system and shows results of basic arithmetic operations.
+
+Compilation and Execution:
+Step 1: Save the program as exp06.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp06.c -o exp06
+Step 4: Run the program:
+.\exp06.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

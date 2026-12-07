@@ -1,0 +1,27 @@
+Experiment No. 19.
+
+Aim: Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used:
+
+1) Function: a reusable block with a return type and parameters.
+
+2) Prime number: a number greater than 1 divisible only by 1 and itself.
+
+3) Function call: isPrime(n) returns 1 or 0.
+
+4) Loop: iterates from the lower to the upper limit of the interval.
+
+Application: The program prints all prime numbers between two numbers entered by the user.
+
+Compilation and Execution:
+Step 1: Save the program as exp19.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp19.c -o exp19
+Step 4: Run the program:
+.\exp19.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

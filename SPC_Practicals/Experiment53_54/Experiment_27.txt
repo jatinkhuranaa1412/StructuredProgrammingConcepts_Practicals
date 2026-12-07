@@ -1,0 +1,27 @@
+Experiment No. 27.
+
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+
+1) Structure: struct distance has feet and inch members.
+
+2) Distance addition: feet and inches are added separately.
+
+3) Carry logic: if inches are 12 or more, subtract 12 from inches and add 1 to feet (inch / 12 and inch % 12).
+
+4) Dot operator: accesses structure members, e.g., d1.feet and d1.inch.
+
+Application: The program reads two distances in feet and inches and prints their sum in normalised form, where inches are always less than 12.
+
+Compilation and Execution:
+Step 1: Save the program as exp27.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp27.c -o exp27
+Step 4: Run the program:
+.\exp27.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

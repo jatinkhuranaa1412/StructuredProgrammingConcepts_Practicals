@@ -1,0 +1,27 @@
+Experiment No. 17.
+
+Aim: Write the program to print the following pattern: 1 2 3 4 5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36
+
+Concept Used:
+
+1) Nested for loops: rows i = 1 to 6 and columns j = 1 to 6.
+
+2) Pattern logic: each element equals i * j.
+
+3) Formatting: %4d keeps columns aligned.
+
+4) Newline after each row forms the table.
+
+Application: The program prints a 6 x 6 multiplication-table pattern.
+
+Compilation and Execution:
+Step 1: Save the program as exp17.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp17.c -o exp17
+Step 4: Run the program:
+.\exp17.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

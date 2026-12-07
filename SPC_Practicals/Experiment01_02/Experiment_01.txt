@@ -1,0 +1,27 @@
+Experiment No. 1.
+
+Aim: Install C compiler (GCC), set up IDE (Visual Studio Code), compile and run the first “Hello, World!” program. Understand program structure, preprocessors, and compilation flow.
+
+Concept Used:
+
+1) Compiler: GCC translates C source into an executable.
+
+2) IDE: Visual Studio Code provides an editor and terminal.
+
+3) Program structure: stdio.h declares printf; main is the entry point.
+
+4) Compilation: preprocessing, compilation, assembly and linking produce the executable.
+
+Application: The compiler checks the syntax before generating the executable. The return value 0 indicates successful completion.
+
+Compilation and Execution:
+Step 1: Save the program as exp01.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp01.c -o exp01
+Step 4: Run the program:
+.\exp01.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

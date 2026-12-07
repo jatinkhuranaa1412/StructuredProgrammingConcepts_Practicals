@@ -1,0 +1,27 @@
+Experiment No. 4.
+
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+
+1) Input: scanf() reads values from the keyboard using format specifiers (%s, %d, %f).
+
+2) Output: printf() prints formatted text using format specifiers and width/precision.
+
+3) Variables: char array for name, int for age, float for marks.
+
+4) Arithmetic: total and average are computed from the three marks.
+
+Application: The program accepts student details at run time and displays them in a neat, formatted layout.
+
+Compilation and Execution:
+Step 1: Save the program as exp04.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp04.c -o exp04
+Step 4: Run the program:
+.\exp04.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

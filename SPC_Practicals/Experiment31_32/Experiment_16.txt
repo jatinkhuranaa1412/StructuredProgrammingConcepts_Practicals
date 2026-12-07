@@ -1,0 +1,27 @@
+Experiment No. 16.
+
+Aim: Write a program to print the following patterns: a) left-aligned star triangle b) right-aligned star triangle (as shown in the course plan)
+
+Concept Used:
+
+1) Nested loops: outer loop controls rows and inner loop controls columns.
+
+2) Pattern a): row i prints i stars.
+
+3) Pattern b): row i prints (n - i) spaces followed by i stars.
+
+4) Output: printf("*") and printf("\n") control layout.
+
+Application: The program prints both star patterns for the given number of rows.
+
+Compilation and Execution:
+Step 1: Save the program as exp16.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp16.c -o exp16
+Step 4: Run the program:
+.\exp16.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

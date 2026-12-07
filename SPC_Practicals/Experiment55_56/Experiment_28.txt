@@ -1,0 +1,27 @@
+Experiment No. 28.
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+
+1) Structure: struct complex has real and imaginary members.
+
+2) Complex addition: (a + bi) + (c + di) = (a + c) + (b + d)i.
+
+3) Function: a function accepts and returns structures.
+
+4) Dot operator: accesses structure members.
+
+Application: The program reads two complex numbers and prints their sum.
+
+Compilation and Execution:
+Step 1: Save the program as exp28.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp28.c -o exp28
+Step 4: Run the program:
+.\exp28.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

@@ -1,0 +1,27 @@
+Experiment No. 3.
+
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+
+1) Preprocessor: processes directives beginning with # before compilation.
+
+2) #define: creates symbolic constants and macros by text substitution.
+
+3) #include: inserts the contents of a header file such as stdio.h.
+
+4) Comments: removed by the preprocessor, so they have no effect on execution.
+
+Application: Macros replace constant names with their values before compilation, and code placed inside comments is never executed.
+
+Compilation and Execution:
+Step 1: Save the program as exp03.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp03.c -o exp03
+Step 4: Run the program:
+.\exp03.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

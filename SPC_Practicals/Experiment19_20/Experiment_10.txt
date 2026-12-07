@@ -1,0 +1,27 @@
+Experiment No. 10.
+
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+
+1) Decision making: if, else-if ladder selects one branch from many conditions.
+
+2) switch-case: selects a block based on the value of an expression.
+
+3) break: prevents fall-through between cases.
+
+4) Grade logic: marks are mapped to grades (e.g., O, A, B, C, F) and remarks.
+
+Application: The program determines the grade from marks using else-if and displays a matching remark using switch-case.
+
+Compilation and Execution:
+Step 1: Save the program as exp10.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp10.c -o exp10
+Step 4: Run the program:
+.\exp10.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

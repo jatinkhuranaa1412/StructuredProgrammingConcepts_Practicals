@@ -1,0 +1,27 @@
+Experiment No. 12.
+
+Aim: Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+
+1) for loop: loop with initialisation, condition and update in one statement.
+
+2) Armstrong number: sum of each digit raised to the power of the number of digits equals the number (e.g., 153).
+
+3) Digit extraction: % 10 gives last digit and / 10 removes it.
+
+4) math.h: pow() raises a digit to a power.
+
+Application: The program tells whether the entered number is an Armstrong number.
+
+Compilation and Execution:
+Step 1: Save the program as exp12.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp12.c -o exp12 -lm
+Step 4: Run the program:
+.\exp12.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

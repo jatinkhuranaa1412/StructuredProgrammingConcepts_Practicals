@@ -1,0 +1,27 @@
+Experiment No. 22.
+
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+
+1) 1D array: stores multiple marks of the same type in contiguous memory.
+
+2) Traversal: a loop computes total, average, highest and lowest.
+
+3) 2D array: arr[row][col] represents a matrix.
+
+4) Matrix addition: C[i][j] = A[i][j] + B[i][j].
+
+Application: The program shows the total, average, highest and lowest marks, and prints the sum of two matrices.
+
+Compilation and Execution:
+Step 1: Save the program as exp22.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp22.c -o exp22
+Step 4: Run the program:
+.\exp22.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)

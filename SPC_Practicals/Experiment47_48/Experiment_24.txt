@@ -1,0 +1,27 @@
+Experiment No. 24.
+
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Concept Used:
+
+1) Multi-dimensional arrays: int a[r][c] stores a matrix.
+
+2) Multiplication rule: columns of the first matrix must equal rows of the second.
+
+3) Formula: C[i][j] = sum of A[i][k] * B[k][j].
+
+4) Three nested loops: rows, columns and the summation index.
+
+Application: The program multiplies two matrices and prints the product matrix.
+
+Compilation and Execution:
+Step 1: Save the program as exp24.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp24.c -o exp24
+Step 4: Run the program:
+.\exp24.exe
+
+
+--------------------------------------------------
+Jatin Khurana [2610990500] (G12A)
