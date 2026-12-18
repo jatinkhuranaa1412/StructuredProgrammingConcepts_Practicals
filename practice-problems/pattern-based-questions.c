@@ -36,6 +36,27 @@ int main(){
         }
         printf("\n");
     }
+    printf("\n");
+    //3. Self-Practice
+    int k = 1;
+    for (int i = 1; i <= 3; i++)
+    {
+        for (int j = 1; j <= i; j++)
+        {
+            printf("%d ",k);
+            k++;
+        }
+        printf("\n");
+    }
+    for (int i = 3; i >= 1; i--)
+    {   int l = (i*(i-1)/2) + 1;
+        for (int j = 1; j <= i; j++)
+        {
+            printf("%d ",l);
+            l++;
+        }
+        printf("\n");
+    }
     
     
 }
